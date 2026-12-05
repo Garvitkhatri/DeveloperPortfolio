@@ -2,7 +2,7 @@
  SYSTEM INFORMATION REPORT
  Name    : Garvit Khatri
  Roll No : 2601660023
- Date    : Sat Dec  5 12:59:19 PM EST 2026
+ Date    : Sat Dec  5 01:00:40 PM EST 2026
 ==================================================
 
 --- CPU ---
@@ -11,13 +11,13 @@ Cores : 4
 
 --- Memory ---
 Total : 1.9Gi
-Used  : 1.5Gi
+Used  : 1.6Gi
 
 --- Top 3 Processes by CPU Usage ---
     PID USER     %CPU %MEM COMMAND
-  18496 kali      300  0.2 ps
-  15664 kali     73.7 23.0 firefox-esr
-  16030 kali     37.5 32.6 Isolated Web Co
+  15664 kali     57.1 22.9 firefox-esr
+  16030 kali     29.0 32.2 Isolated Web Co
+    941 root     13.6  8.0 Xorg
 
 ==================================================
 Report generated successfully.
