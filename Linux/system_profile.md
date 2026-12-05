@@ -15,6 +15,8 @@
 | Kernel Version | 6.16.8+kali-amd64 |
 <!-- SPECS-END -->
 
+Note: collected on Kali Linux running in a VMware virtual machine.
+
 Commands used: `lscpu`, `free -h`, `lsblk`, `uname -a`
 
 ## Binary Number Representation
