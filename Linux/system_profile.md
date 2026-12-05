@@ -8,7 +8,7 @@
 | CPU Model Name | Intel(R) Core(TM) i5-5300U CPU @ 2.30GHz |
 | CPU Cores | 4 |
 | Total RAM | 1.9Gi |
-| Available RAM | 385Mi |
+| Available RAM | 347Mi |
 | Primary Storage Size | 81G (/dev/sda) |
 | Primary Storage Type | HDD |
 | Operating System | Kali GNU/Linux Rolling |

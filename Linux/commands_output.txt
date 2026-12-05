@@ -1,6 +1,6 @@
 $ ls -la ~
-total 160
-drwx------ 20 kali kali  4096 Dec  5 12:42 .
+total 164
+drwx------ 21 kali kali  4096 Dec  5 12:59 .
 drwxr-xr-x  7 root root  4096 Nov 28 15:26 ..
 -rw-r--r--  1 kali kali   220 Dec  2  2025 .bash_logout
 -rw-r--r--  1 kali kali  5551 Dec  2  2025 .bashrc
@@ -10,6 +10,7 @@ drwxr-xr-x 14 kali kali  4096 Dec  5 12:58 .config
 drwxrwxr-x  3 kali kali  4096 Oct  9 09:16 cse103_lab
 drwxr-xr-x  2 kali kali  4096 Feb  9  2026 Desktop
 drwxrwxr-x  8 kali kali  4096 Dec  5 12:42 DeveloperPortfolio
+drwxrwxr-x  2 kali kali  4096 Dec  5 12:59 DeveloperPortfolio_Backups
 -rw-r--r--  1 kali kali    35 Feb  9  2026 .dmrc
 drwxr-xr-x  2 kali kali  4096 Feb  9  2026 Documents
 drwxr-xr-x  2 kali kali  4096 Dec  5 12:58 Downloads
@@ -39,7 +40,7 @@ drwxr-xr-x  2 kali kali  4096 Feb  9  2026 Videos
 
 $ ps aux | head -10
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root           1  0.3  0.6  24584 11916 ?        Ss   12:29   0:05 /usr/lib/systemd/systemd --system --deserialize=83 splash
+root           1  0.3  0.5  24584 11760 ?        Ss   12:29   0:05 /usr/lib/systemd/systemd --system --deserialize=83 splash
 root           2  0.0  0.0      0     0 ?        S    12:29   0:00 [kthreadd]
 root           3  0.0  0.0      0     0 ?        S    12:29   0:00 [pool_workqueue_release]
 root           4  0.0  0.0      0     0 ?        I<   12:29   0:00 [kworker/R-rcu_gp]
@@ -55,7 +56,7 @@ udev            865M     0  865M   0% /dev
 tmpfs           194M  1.3M  193M   1% /run
 /dev/sda1        79G   16G   59G  22% /
 tmpfs           968M  8.0K  968M   1% /dev/shm
-tmpfs           968M  176K  968M   1% /tmp
+tmpfs           968M  208K  968M   1% /tmp
 none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
 tmpfs           194M  4.1M  190M   3% /run/user/1000
 none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
@@ -63,5 +64,5 @@ none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
 
 $ free -h
                total        used        free      shared  buff/cache   available
-Mem:           1.9Gi       1.5Gi       147Mi        44Mi       438Mi       383Mi
-Swap:          953Mi       441Mi       512Mi
+Mem:           1.9Gi       1.6Gi        98Mi        44Mi       448Mi       346Mi
+Swap:          953Mi       422Mi       531Mi
