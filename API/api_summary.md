@@ -22,3 +22,7 @@ cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.f
 | `repos:.public_repos` | Public repository count, renamed to `repos` |
 | `followers:.followers` | Follower count |
 | `joined:.created_at` | Account creation date, renamed to `joined` |
+
+## Python Script
+
+Run `python3 API/analyze.py` to print a summary of the two saved JSON files.
