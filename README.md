@@ -14,6 +14,7 @@ Portfolio of **Garvit Khatri** (Roll No. 2601660023), BCA (Cyber Security), K.R.
 - [Backup script demo](Screenshots/backup_demo.png)
 - [GitHub profile](Screenshots/github_profile.png)
 - [LinkedIn profile](Screenshots/linkedin_profile.png)
+- [LinkedIn project](Screenshots/linkedin_project.png)
 
 ## Links
 
