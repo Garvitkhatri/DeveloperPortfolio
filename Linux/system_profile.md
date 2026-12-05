@@ -5,14 +5,14 @@
 <!-- SPECS-START -->
 | Component | Specification |
 |-----------|---------------|
-| CPU Model Name | _to be collected_ |
-| CPU Cores | _to be collected_ |
-| Total RAM | _to be collected_ |
-| Available RAM | _to be collected_ |
-| Primary Storage Size | _to be collected_ |
-| Primary Storage Type | _to be collected_ |
-| Operating System | _to be collected_ |
-| Kernel Version | _to be collected_ |
+| CPU Model Name | Intel(R) Core(TM) i5-5300U CPU @ 2.30GHz |
+| CPU Cores | 4 |
+| Total RAM | 1.9Gi |
+| Available RAM | 385Mi |
+| Primary Storage Size | 81G (/dev/sda) |
+| Primary Storage Type | HDD |
+| Operating System | Kali GNU/Linux Rolling |
+| Kernel Version | 6.16.8+kali-amd64 |
 <!-- SPECS-END -->
 
 Commands used: `lscpu`, `free -h`, `lsblk`, `uname -a`
