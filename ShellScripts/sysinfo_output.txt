@@ -1,0 +1,23 @@
+==================================================
+ SYSTEM INFORMATION REPORT
+ Name    : Garvit Khatri
+ Roll No : 2601660023
+ Date    : Sat Dec  5 12:59:19 PM EST 2026
+==================================================
+
+--- CPU ---
+Model : Intel(R) Core(TM) i5-5300U CPU @ 2.30GHz
+Cores : 4
+
+--- Memory ---
+Total : 1.9Gi
+Used  : 1.5Gi
+
+--- Top 3 Processes by CPU Usage ---
+    PID USER     %CPU %MEM COMMAND
+  18496 kali      300  0.2 ps
+  15664 kali     73.7 23.0 firefox-esr
+  16030 kali     37.5 32.6 Isolated Web Co
+
+==================================================
+Report generated successfully.
